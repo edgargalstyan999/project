@@ -14,8 +14,14 @@
       "zara.com/am/hy woman blazers"
     ],
     "categories": {
-      "women": ["https://www.zara.com/am/en/woman-blazers-l1055.html"],
-      "men": ["https://www.zara.com/am/en/man-blazers-l608.html"]
+      "women_blazers": {
+        "es": "https://www.zara.com/es/en/woman-blazers-l1055.html",
+        "am": "https://www.zara.com/am/en/woman-blazers-l1055.html"
+      },
+      "men_blazers": {
+        "es": "https://www.zara.com/es/en/man-blazers-l608.html",
+        "am": "https://www.zara.com/am/en/man-blazers-l608.html"
+      }
     }
   },
   "mango": {
@@ -33,8 +39,10 @@
       "shop.mango.com/am/en/c/women/blazers"
     ],
     "categories": {
-      "women": ["https://shop.mango.com/am/en/c/women/blazers/193c791e"],
-      "men": ["https://shop.mango.com/am/en/c/men/blazers"]
+      "women_blazers": {
+        "es": "https://shop.mango.com/es/es/c/mujer/blazers/193c791e",
+        "am": "https://shop.mango.com/am/en/c/women/blazers/193c791e"
+      }
     }
   },
   "massimo-dutti": {
@@ -51,9 +59,11 @@
       "Massimo Dutti Yerevan price <product>"
     ],
     "categories": {
-      "women": ["https://www.massimodutti.com/es/en/women/blazers-n1454"],
-      "men": ["https://www.massimodutti.com/es/en/men/blazers-n1461"]
+      "women_blazers": {
+        "es": "https://www.massimodutti.com/es/en/women/blazers-n1454"
+      }
     },
     "note": "No Armenian online shop found as of 2026-12-02. Without a verified Yerevan price there is no compare-at price, so the product page shows only the mek price."
-  }
+  },
+  "_note": "Category URLs feed the Apify runs (mek-catalog apify_prices). Unverified URLs are fixed after the first run: if a run returns 0 products for a URL, replace it with the current category link from the brand site."
 }

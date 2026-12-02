@@ -1,0 +1,23 @@
+{
+  "max_charge_usd_per_run": 1.0,
+  "default_max_results": 100,
+  "poll_seconds": 60,
+  "max_wait_seconds": 900,
+  "actors": {
+    "zara": {
+      "actor": "datasaurus~zara",
+      "why": "Most-used Zara actor on the Apify Store (12k+ runs); lists zara.com/am among its markets; pay per result.",
+      "input": {"start_urls": "{url_objects}", "scrape_product_page": true, "deduplicate_across_all_start_urls": false, "max_results": "{max_results}"}
+    },
+    "massimo-dutti": {
+      "actor": "datasaurus~massimodutti",
+      "why": "Same vendor and input shape as the Zara actor; Spain only, Massimo Dutti has no Armenian online shop.",
+      "input": {"start_urls": "{url_objects}", "deduplicate_across_all_start_urls": false, "max_results": "{max_results}"}
+    },
+    "mango": {
+      "actor": "abotapi~mango-com-scraper",
+      "why": "The only maintained Mango actor; url mode reads product and category pages in any market.",
+      "input": {"mode": "url", "urls": "{urls}", "maxItems": "{max_results}", "fetchDetails": false}
+    }
+  }
+}
