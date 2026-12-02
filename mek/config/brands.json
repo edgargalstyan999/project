@@ -1,0 +1,59 @@
+{
+  "zara": {
+    "name": "Zara",
+    "genitive_hy": "Zara-ի",
+    "eu_market": "es",
+    "local_store_online": true,
+    "local_url": "https://www.zara.com/am/en/",
+    "eu_url": "https://www.zara.com/es/en/",
+    "product_url_pattern": "https://www.zara.com/{market}/en/{slug}-p{ref}.html",
+    "ref_hint": "8 digits after -p in the product URL, e.g. 07522272",
+    "search_hints": [
+      "site:zara.com/am <English product name> AMD",
+      "site:zara.com/es <English product name> EUR",
+      "zara.com/am/hy woman blazers"
+    ],
+    "categories": {
+      "women": ["https://www.zara.com/am/en/woman-blazers-l1055.html"],
+      "men": ["https://www.zara.com/am/en/man-blazers-l608.html"]
+    }
+  },
+  "mango": {
+    "name": "Mango",
+    "genitive_hy": "Mango-ի",
+    "eu_market": "es",
+    "local_store_online": true,
+    "local_url": "https://shop.mango.com/am/en/",
+    "eu_url": "https://shop.mango.com/es/es/",
+    "product_url_pattern": "https://shop.mango.com/{market}/.../{slug}_{ref}",
+    "ref_hint": "8 digits at the end of the product URL, e.g. 27041294 (colour codes like /05/00 after it are not part of the ref)",
+    "search_hints": [
+      "shop.mango.com/am/en <ref>",
+      "shop.mango.com/es/es <ref> precio",
+      "shop.mango.com/am/en/c/women/blazers"
+    ],
+    "categories": {
+      "women": ["https://shop.mango.com/am/en/c/women/blazers/193c791e"],
+      "men": ["https://shop.mango.com/am/en/c/men/blazers"]
+    }
+  },
+  "massimo-dutti": {
+    "name": "Massimo Dutti",
+    "genitive_hy": "Massimo Dutti-ի",
+    "eu_market": "es",
+    "local_store_online": false,
+    "local_url": null,
+    "eu_url": "https://www.massimodutti.com/es/en/",
+    "product_url_pattern": "https://www.massimodutti.com/{market}/en/{slug}-l{ref}",
+    "ref_hint": "numeric product id in the URL after -l; the shop answers automated fetches with 403, so prices usually come from search snippets",
+    "search_hints": [
+      "massimodutti.com/es <English product name> €",
+      "Massimo Dutti Yerevan price <product>"
+    ],
+    "categories": {
+      "women": ["https://www.massimodutti.com/es/en/women/blazers-n1454"],
+      "men": ["https://www.massimodutti.com/es/en/men/blazers-n1461"]
+    },
+    "note": "No Armenian online shop found as of 2026-12-02. Without a verified Yerevan price there is no compare-at price, so the product page shows only the mek price."
+  }
+}

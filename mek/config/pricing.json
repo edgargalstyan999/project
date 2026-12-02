@@ -1,0 +1,9 @@
+{
+  "eur_amd_rate": 475,
+  "service_fee_amd": 4400,
+  "round_to_amd": 100,
+  "min_saving_amd": 1000,
+  "max_price_change_pct_without_review": 25,
+  "stale_after_days": 3,
+  "note": "mek price = round(price_eur * eur_amd_rate + service_fee_amd, round_to_amd). Matches every product listed as of 2026-12-02. Change these numbers only on the owner's instruction."
+}
